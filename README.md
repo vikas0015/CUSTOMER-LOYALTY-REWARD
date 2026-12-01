@@ -9,7 +9,7 @@ PHP 8, MySQL/MariaDB (PDO), plain CSS (glass effect with `backdrop-filter`). See
 
 ## Setup and run (XAMPP + VS Code)
 1. Install XAMPP; start **Apache** and **MySQL**.
-2. Put this folder at `C:\xampp\htdocs\boxback` and open it in VS Code.
+2. Put this folder at `C:\xampp\htdocs\CUSTOMER-LOYALTY-REWARD-main` and open it in VS Code.
 3. Copy `.env.example` to `.env` and set `DB_PASS` if your MySQL root has a password (a fresh XAMPP has none; if `.env` is missing, defaults are used).
 4. In http://localhost/phpmyadmin choose **Import**, select `database.sql`, click **Import**.
 5. Visit http://localhost/boxback/
